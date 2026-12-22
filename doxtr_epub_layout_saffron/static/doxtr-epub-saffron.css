@@ -1,0 +1,242 @@
+/* doxtr-epub-layout-saffron: Zero-JS reflowable EPUB3 cookbook stylesheet.
+ * Uses pure static --dd-* custom properties compatible with all e-readers.
+ */
+
+body {
+  font-family: var(--dd-font-sans, Georgia, serif);
+  line-height: 1.58;
+  color: var(--dd-text, #241c15);
+  background-color: var(--dd-bg, #fcf9f4);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--dd-font-heading, Georgia, serif);
+  line-height: 1.24;
+  color: var(--dd-text, #241c15);
+}
+
+h1 {
+  border-bottom: 2px solid var(--dd-primary, #a83b1a);
+  padding-bottom: 0.22em;
+  margin-top: 0.8em;
+}
+
+h2 {
+  border-bottom: 1px solid var(--dd-border, #d6cbb8);
+  padding-bottom: 0.14em;
+  margin-top: 1.4em;
+}
+
+h3 {
+  color: var(--dd-primary, #a83b1a);
+}
+
+a, a:link, a:visited {
+  color: var(--dd-link, #9a3412);
+  text-decoration: underline;
+}
+
+code, pre {
+  font-family: var(--dd-font-mono, monospace);
+}
+
+/* Never invert food photographs in dark reader modes */
+img.no-auto-image-adapt,
+img.saffron-recipe-hero-img {
+  max-width: 100%;
+  height: auto;
+  filter: none;
+}
+
+/* Editorial Recipe Card */
+div.saffron-epub-recipe {
+  border: 1px solid var(--dd-border, #d6cbb8);
+  border-top: 3px solid var(--dd-primary, #a83b1a);
+  background-color: var(--dd-bg, #fcf9f4);
+  padding: 0.9em 1em;
+  margin: 1em 0 1.4em 0;
+}
+
+p.saffron-epub-kicker {
+  font-size: 0.78em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dd-primary, #a83b1a);
+  margin: 0 0 0.25em 0;
+}
+
+h2.saffron-epub-title {
+  border: 0;
+  padding: 0;
+  margin: 0 0 0.25em 0;
+  font-size: 1.5em;
+  color: var(--dd-text, #241c15);
+}
+
+p.saffron-epub-subtitle {
+  font-family: var(--dd-font-heading, Georgia, serif);
+  font-style: italic;
+  color: var(--dd-text-muted, #594c3f);
+  margin: 0 0 0.45em 0;
+}
+
+p.saffron-epub-summary {
+  margin: 0 0 0.6em 0;
+}
+
+p.saffron-epub-badges {
+  font-size: 0.82em;
+  font-weight: bold;
+  color: var(--dd-secondary, #365b3b);
+  margin: 0 0 0.65em 0;
+}
+
+div.saffron-epub-hero {
+  margin: 0.6em 0 0.9em 0;
+  text-align: center;
+}
+
+table.saffron-epub-meta {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--dd-surface, #f4efe6);
+  border: 1px solid var(--dd-border, #d6cbb8);
+  margin: 0.6em 0 1em 0;
+  font-size: 0.88em;
+}
+
+table.saffron-epub-meta th {
+  width: 28%;
+  text-align: left;
+  padding: 0.35em 0.6em;
+  color: var(--dd-text-muted, #594c3f);
+  border-bottom: 1px solid var(--dd-border, #d6cbb8);
+}
+
+table.saffron-epub-meta td {
+  padding: 0.35em 0.6em;
+  color: var(--dd-text, #241c15);
+  font-family: var(--dd-font-mono, monospace);
+  border-bottom: 1px solid var(--dd-border, #d6cbb8);
+}
+
+div.saffron-epub-ingredients {
+  background-color: var(--dd-surface, #f4efe6);
+  border: 1px solid var(--dd-border, #d6cbb8);
+  border-left: 3px solid var(--dd-secondary, #365b3b);
+  padding: 0.7em 0.9em;
+  margin: 0.8em 0;
+}
+
+h3.saffron-epub-section-title {
+  margin: 0 0 0.45em 0;
+  font-size: 1.12em;
+  color: var(--dd-primary, #a83b1a);
+  border-bottom: 1px solid var(--dd-border, #d6cbb8);
+  padding-bottom: 0.15em;
+}
+
+h4.saffron-epub-group-title {
+  margin: 0.65em 0 0.25em 0;
+  font-size: 0.84em;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dd-secondary, #365b3b);
+}
+
+ul.saffron-epub-ing-list {
+  margin: 0.2em 0 0.4em 1.2em;
+  padding: 0;
+}
+
+ul.saffron-epub-ing-list li {
+  margin-bottom: 0.22em;
+}
+
+span.saffron-epub-amt {
+  font-family: var(--dd-font-mono, monospace);
+  font-weight: bold;
+  color: var(--dd-primary, #a83b1a);
+}
+
+span.saffron-epub-note {
+  font-style: italic;
+  color: var(--dd-text-muted, #594c3f);
+  font-size: 0.92em;
+}
+
+ol.saffron-epub-step-list {
+  margin: 0.4em 0 0.6em 1.4em;
+  padding: 0;
+}
+
+li.saffron-epub-step {
+  margin-bottom: 0.65em;
+}
+
+strong.saffron-epub-qty {
+  font-family: var(--dd-font-mono, monospace);
+  color: var(--dd-primary, #a83b1a);
+}
+
+span.saffron-epub-timer {
+  font-family: var(--dd-font-mono, monospace);
+  font-weight: bold;
+  color: var(--dd-secondary, #365b3b);
+  border: 1px solid var(--dd-border, #d6cbb8);
+  padding: 0 0.3em;
+}
+
+div.saffron-epub-note {
+  background-color: var(--dd-surface, #f4efe6);
+  border: 1px solid var(--dd-border, #d6cbb8);
+  border-left: 3px solid var(--dd-accent, #8c5300);
+  padding: 0.65em 0.85em;
+  margin: 0.8em 0;
+}
+
+p.saffron-epub-note-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  letter-spacing: 0.06em;
+  color: var(--dd-accent, #8c5300);
+  margin: 0 0 0.25em 0;
+}
+
+div.saffron-epub-nutrition table,
+table.docutils {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8em 0;
+  border-top: 2px solid var(--dd-primary, #a83b1a);
+  border-bottom: 2px solid var(--dd-primary, #a83b1a);
+  font-size: 0.88em;
+}
+
+div.saffron-epub-nutrition th,
+div.saffron-epub-nutrition td,
+table.docutils th,
+table.docutils td {
+  padding: 0.3em 0.5em;
+  border-bottom: 1px solid var(--dd-border, #d6cbb8);
+  text-align: left;
+}
+
+div.admonition {
+  border: 1px solid var(--dd-border, #d6cbb8);
+  border-left: 3px solid var(--dd-primary, #a83b1a);
+  background-color: var(--dd-surface, #f4efe6);
+  color: var(--dd-text, #241c15);
+  padding: 0.65em 0.85em;
+  margin: 1em 0;
+}
+
+div.admonition p.admonition-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.84em;
+  color: var(--dd-primary, #a83b1a);
+  margin: 0 0 0.3em 0;
+}

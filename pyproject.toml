@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doxtr-epub-layout-saffron"
+version = "0.1.0"
+authors = [{ name = "Jens Frey", email = "jens.frey@coffeecrew.org" }]
+description = "Saffron editorial cookbook zero-JS EPUB3 layout theme for Sphinx and Doxtr"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "doxtr-theme-core>=0.6.0",
+    "doxtr-epub-layout-core>=0.1.0",
+    "pillow>=10.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Framework :: Sphinx :: Extension",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Documentation :: Sphinx",
+]
+
+[project.urls]
+Homepage = "https://github.com/doxtr/doxtr-epub-layout-saffron"
+Repository = "https://github.com/doxtr/doxtr-epub-layout-saffron"
+Issues = "https://github.com/doxtr/doxtr-epub-layout-saffron/issues"
+
+[project.entry-points."sphinx.html_themes"]
+doxtr_epub_saffron = "doxtr_epub_layout_saffron"
+doxtr_epub_layout_saffron = "doxtr_epub_layout_saffron"
+
+[project.entry-points."doxtr.layouts"]
+epub_saffron = "doxtr_epub_layout_saffron"
+
+[tool.setuptools.packages.find]
+include = ["doxtr_epub_layout_saffron*"]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.package-data]
+doxtr_epub_layout_saffron = [
+    "theme.conf",
+    "static/*.css",
+]
