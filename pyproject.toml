@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "doxtr-epub-layout-saffron"
-version = "0.1.0"
+version = "0.2.0"
 authors = [{ name = "Jens Frey", email = "jens.frey@coffeecrew.org" }]
 description = "Saffron editorial cookbook zero-JS EPUB3 layout theme for Sphinx and Doxtr"
 readme = "README.md"

@@ -72,6 +72,13 @@ Chocolate Olive Oil Torte
 
    .. steps::
       Melt chocolate, whisk in oil and eggs, bake :timer:`35 min`.
+
+   .. nutrition::
+      :per: per slice
+      :serving-weight: 100 g
+
+      Calories | 430 kcal
+      Protein | 6 g
 """,
         encoding="utf-8",
     )
@@ -84,7 +91,19 @@ Chocolate Olive Oil Torte
         assert any(n.endswith("doxtr-epub-saffron.css") for n in names)
         assert any(n.endswith("doxtr-epub-cover.png") for n in names)
         assert any(n.endswith("doxtr-epub-cover-dark.png") for n in names)
-        assert not any(n.endswith(("doxtr-core.js", "doxtr-recipe-calc.js", "doxtr-recipe-finder.js")) for n in names)
+        assert not any(
+            n.endswith(
+                (
+                    "doxtr-core.js",
+                    "doxtr-recipe-calc.js",
+                    "doxtr-kitchen-timers.js",
+                    "doxtr-nutrition-mix.js",
+                    "doxtr-saffron-sw.js",
+                    "doxtr-recipe-finder.js",
+                )
+            )
+            for n in names
+        )
 
         light_bytes = next(zf.read(n) for n in names if n.endswith("doxtr-epub-cover.png"))
         dark_bytes = next(zf.read(n) for n in names if n.endswith("doxtr-epub-cover-dark.png"))
@@ -105,6 +124,8 @@ Chocolate Olive Oil Torte
 
         torte_xhtml = next(zf.read(n).decode("utf-8") for n in names if n.endswith("torte.xhtml"))
         assert "saffron-epub-recipe" in torte_xhtml
+        assert "Per 100 g (mixed)" in torte_xhtml
+        assert "430 kcal" in torte_xhtml
         assert "<input" not in torte_xhtml
         assert "<button" not in torte_xhtml
         assert "application/ld+json" not in torte_xhtml

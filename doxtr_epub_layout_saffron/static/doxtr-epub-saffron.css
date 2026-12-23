@@ -205,6 +205,20 @@ p.saffron-epub-note-title {
   margin: 0 0 0.25em 0;
 }
 
+p.saffron-epub-nutr-meta {
+  font-size: 0.82em;
+  font-style: italic;
+  color: var(--dd-text-muted, #594c3f);
+  margin: 0.15em 0 0.35em 0;
+}
+
+div.saffron-epub-nutrition thead th {
+  background-color: var(--dd-surface-alt, #eae2d4);
+  color: var(--dd-text, #241c15);
+  font-weight: bold;
+  border-bottom: 1px solid var(--dd-primary, #a83b1a);
+}
+
 div.saffron-epub-nutrition table,
 table.docutils {
   width: 100%;
