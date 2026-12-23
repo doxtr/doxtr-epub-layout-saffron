@@ -12,7 +12,7 @@ from doxtr_theme_core import register_layout
 
 from .cover import has_custom_cover_background, render_saffron_cover_png
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 THEME_DIR = Path(__file__).resolve().parent
 
